@@ -12,3 +12,4 @@ C:\Users\student\Desktop\ClassroomTasks\DelegateTasks\DelegateTasks\obj\Debug\ne
 C:\Users\student\Desktop\ClassroomTasks\DelegateTasks\DelegateTasks\obj\Debug\net8.0\DelegateTasks.pdb
 C:\Users\student\Desktop\ClassroomTasks\DelegateTasks\DelegateTasks\obj\Debug\net8.0\DelegateTasks.genruntimeconfig.cache
 C:\Users\student\Desktop\ClassroomTasks\DelegateTasks\DelegateTasks\obj\Debug\net8.0\ref\DelegateTasks.dll
+C:\Users\student\Desktop\ClassroomTasks\DelegateTasks\DelegateTasks\obj\Debug\net8.0\DelegateTasks.sourcelink.json
